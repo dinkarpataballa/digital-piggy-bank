@@ -1,0 +1,10 @@
+.claude/
+node_modules/
+data/
+.env
+dist/
+*.db
+*.db-journal
+*.db-wal
+firebase-service-account.json
+client/.env.local
